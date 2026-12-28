@@ -1,0 +1,23 @@
+# build output
+/build/
+/out/
+*.exe
+*.o
+
+# the game's own files and anything made from them: never commit these
+[Rr][Ss][Cc]/
+[Ss][Cc][Rr][Ii][Pp][Tt][Ss]/
+*.[Rr][Ss][Cc]
+*.[Mm][Pp][Ss]
+*.[Ss][Mm][Kk]
+*.[Ii][Cc][Oo]
+*.[Ii][Ss][Oo]
+*.wav
+*.png
+
+# players, settings and logs
+4THADV.DAT
+cf4.ini
+cf4.log
+engine.log
+debug.txt
