@@ -421,5 +421,5 @@ This is an unofficial fan project. It isn't affiliated with, endorsed by or supp
 ClueFinders. The game's name, characters, art, sound, scripts and movies belong to their respective owners. None of
 them are included here; use your own copy.
 
-No licence has been chosen for this code yet. Until there is a `LICENSE` file, the usual copyright rules apply: you
-can read it here, but ask before reusing it.
+The code in this repository is free to use, change and share under the [MIT License](LICENSE). The licence covers this
+code only, not the game.
