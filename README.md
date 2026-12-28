@@ -1,4 +1,4 @@
-# CF4 engine for Windows
+# ClueFinders 4th Grade Adventures: Engine Rebuild
 
 An unofficial, from-scratch engine that runs **The ClueFinders 4th Grade Adventures** natively on modern Windows.
 
